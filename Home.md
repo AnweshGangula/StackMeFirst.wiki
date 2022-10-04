@@ -1,26 +1,11 @@
 Welcome to the StackMeFirst wiki! You can find instructions and features here.
 
-# StackMeFirst
+# Why do you need "Stack Me First"
 
-"Stack Me First" is a browser Extension (currently only available in [Google Chrome][1], [Microsoft Edge][2] & [Firefox][3]) that highlights & lists
+StackOverflow has always been the go to place for me, anytime I get stuck with while writing code. But I always felt like its missing something. 
 
-- Answers posted by the current user in the currently visible page of the Stack Overflow.
-- Comments posted by the current user in the currently visible page of the Stack Overflow
+I often find myself asking or getting stuck at similar situations in my projects while writing code. And most of the times I can remember that I have read about the solution or have used the solution in one of my past projects, but can't recall exactly how. And its often easy to find the answer in stack overflow, but very frequently, I would not find the right resource because of the words I use during my search or because of new questions being added so frequently.
 
-Optionally, you can also use the login button in the popup to highlight & list
+This is where "Stack Me First" could be helpful.
 
-- Answers hidden due to pagination of multiple answers
-- Comments hidden under "show more comments"
-- Linked questions that have been Upvoted/Bookmarked/Posted by the logged in user.
-
-> Note: this does not store or share any data externally.
-
-# Screenshots
-[<img src="https://github.com/AnweshGangula/StackMeFirst/blob/main/Assets/Screenshots/Popup%20Instructions.png" alt="Screenshot of Popup window of 'Stack Me First' plugin" width="300"/>](https://github.com/AnweshGangula/StackMeFirst/blob/main/Assets/Screenshots/Popup%20Instructions.png)
-
-![Screenshot of using Stack Me First to highlight linked questions](https://github.com/AnweshGangula/StackMeFirst/blob/main/Assets/Screenshots/Highlight%20Linked%20Questions.png)
-
-
-[1]: https://chrome.google.com/webstore/detail/stack-me-first/pmjhehdfjfahnlgdblnhhfcimegodmnj
-[2]: https://microsoftedge.microsoft.com/addons/detail/stack-me-first/andilefigneejkadafmdfcmjdnabfbhi
-[3]: https://addons.mozilla.org/en-US/firefox/addon/stack-me-first/
+Navigate to the [next page](../about) to know more about "Stack Me First".
