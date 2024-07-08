@@ -8,4 +8,4 @@ I often find myself asking or getting stuck at similar situations in my projects
 
 This is where "Stack Me First" could be helpful.
 
-Navigate to the [next page](../about) to know more about "Stack Me First".
+Navigate to the [next page](./about) to know more about "Stack Me First".
